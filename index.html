@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <img src="imagens/instagram-logotipo.avif" alt="intstagram-logotipo">
+        <h1>Instagram</h1>
+    </header>
+    <main>
+        <form action="">
+            <p class="maior-texto">Comece a usar o Instagram</p>
+            <p class="menor-texto">Cadastre-se para ver fotos e vídeos dos seus amigos</p>
+
+            <!--Email-->
+            <label for="email" class="campos">Email</label>
+            <input type="text" placeholder="Ex: pessoa@gmail.com">
+
+            <p class="menor-texto">Você poderá receber notificações enviadas por nós. 
+                <span class="link-falso">Saiba por que pedimos suas informações</span>
+            </p>
+
+            <!--Senha-->
+            <label for="senha" class="campos">Senha</label>
+            <input type="text" placeholder="Ex: s0rv3t3G3lad0">
+
+            <!--Data de Nascimento-->
+            <label for="nascimento" class="campos">Data de Nascimento</label>
+            <input type="date" min="1900-01-01" max="2026-05-03">
+
+            <!--Nome Pessoa-->
+            <label for="nome-completo" class="campos">Nome Completo</label>
+            <input type="text" placeholder="Ex: Carlos de Almeida Dirvano">
+
+            <!--Nome Usuário-->
+            <label for="nome-usuario" class="campos">Nome de Usuário</label>
+            <input type="text" placeholder="Ex: CarlinhosGamer_123">
+
+            <p>Ao tocar em Enviar, você concorda em criar uma conta e em seguir os <span class="link-falso">Termos</span>, a 
+                <span class="link-falso">Política de Privacidade</span> e a 
+                <span class="link-falso">Política de Cookies</span> do Instagram.
+            </p>
+
+            <div id="div-botoes">
+                <span id="enviar-btn">Enviar</span>
+                <span id="tenho-conta-btn">Já tenho uma conta</span>
+            </div>
+
+        </form>
+    </main>
+</body>
+</html>
